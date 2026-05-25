@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Estuario Repostería</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700&family=DM+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <nav aria-label="Main navigation">
+        <a href="#" class="navbar__logo">Estuario</a>
+
+        <ul class="navbar__links" id="nav-links">
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li class="navbar__links-cta">
+            <!-- Phone number placeholder — real number to be provided by client (see docs/design.md Open Questions) -->
+            <a
+              href="https://wa.me/573XXXXXXXXX?text=Hola%2C%20me%20gustar%C3%ADa%20hacer%20un%20pedido"
+              class="navbar__cta"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Order via WhatsApp"
+            >Order on WhatsApp</a>
+          </li>
+        </ul>
+
+        <!-- Phone number placeholder — real number to be provided by client (see docs/design.md Open Questions) -->
+        <a
+          href="https://wa.me/573XXXXXXXXX?text=Hola%2C%20me%20gustar%C3%ADa%20hacer%20un%20pedido"
+          class="navbar__cta navbar__cta--desktop"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Order via WhatsApp"
+        >Order on WhatsApp</a>
+
+        <button
+          class="navbar__hamburger"
+          aria-controls="nav-links"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <section id="hero"><!-- Task 02 --></section>
+      <section id="about"><!-- Task 03 --></section>
+      <section id="menu"><!-- Task 04 --></section>
+      <section id="values"><!-- Task 05 --></section>
+      <section id="contact"><!-- Task 06 --></section>
+    </main>
+    <footer id="footer"><!-- Task 07 --></footer>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
